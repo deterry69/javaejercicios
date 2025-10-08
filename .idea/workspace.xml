@@ -1,0 +1,113 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="1f5c5c66-7c88-4ff3-a839-94a2a18185e7" name="Changes" comment="" />
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="Class" />
+      </list>
+    </option>
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 8
+}</component>
+  <component name="ProjectId" id="338dxOidKxxjl0JcYjiapsW3RS3" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "Application.Facrtura.executor": "Run",
+    "Application.Factura.executor": "Run",
+    "Application.Geometria.executor": "Run",
+    "Application.Main media.executor": "Run",
+    "Application.Main.executor": "Run",
+    "Application.Mainsrc.executor": "Run",
+    "Application.Multiples.executor": "Run",
+    "Application.exercise1java.executor": "Run",
+    "Application.main.executor": "Run",
+    "Application.media.executor": "Run",
+    "Application.media.java.executor": "Run",
+    "Application.par.executor": "Run",
+    "Application.quepasa.executor": "Run",
+    "Application.roberto.executor": "Run",
+    "Application.roberto.java.executor": "Run",
+    "Application.tiempo.executor": "Run",
+    "Application.valores.executor": "Run",
+    "Java Scratch.exercise1java.executor": "Run",
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.git.unshallow": "true",
+    "git-widget-placeholder": "master",
+    "onboarding.tips.debug.path": "C:/Users/DAW/Desktop/javaintelij/pruebatema1/src/Main.java",
+    "settings.editor.selected.configurable": "preferences.lookFeel"
+  },
+  "keyToStringList": {
+    "com.intellij.ide.scratch.ScratchImplUtil$2/New Scratch File": [
+      "JAVA"
+    ]
+  }
+}]]></component>
+  <component name="RecentsManager">
+    <key name="MoveFile.RECENT_KEYS">
+      <recent name="C:\Users\DAW\AppData\Roaming\JetBrains\IdeaIC2025.1\scratches\exercise1java" />
+      <recent name="C:\Users\DAW\AppData\Roaming\JetBrains\IdeaIC2025.1\scratches" />
+      <recent name="C:\Users\DAW\IdeaProjects\hola\src" />
+    </key>
+  </component>
+  <component name="RunManager">
+    <configuration name="Mainsrc" type="Application" factoryName="Application">
+      <option name="MAIN_CLASS_NAME" value="Main" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="exercise1java" type="Application" factoryName="Application">
+      <option name="MAIN_CLASS_NAME" value="exercise1java" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="media.java" type="Application" factoryName="Application">
+      <option name="MAIN_CLASS_NAME" value="Main" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="roberto" type="Application" factoryName="Application">
+      <option name="MAIN_CLASS_NAME" value="Main" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="roberto.java" type="Application" factoryName="Application">
+      <option name="MAIN_CLASS_NAME" value="Main" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="1f5c5c66-7c88-4ff3-a839-94a2a18185e7" name="Changes" comment="" />
+      <created>1758702881398</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1758702881398</updated>
+    </task>
+    <servers />
+  </component>
+</project>
